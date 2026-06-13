@@ -1,0 +1,6 @@
+{
+  "name": "FAQ Bakpia Pak Rahmat",
+  "description": "Asisten FAQ Interaktif & Chatbot AI Toko Bakpia Pak Rahmat Semarang",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
